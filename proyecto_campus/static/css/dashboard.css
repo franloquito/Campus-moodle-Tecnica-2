@@ -1,0 +1,120 @@
+/* Reset y Estilos Globales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f4f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor Principal */
+.dashboard-container { 
+    max-width: 1000px; 
+    margin: 100px auto 50px auto !important; 
+    padding: 25px; 
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* Header con el botón a la izquierda */
+.header { 
+    display: flex; 
+    flex-direction: row-reverse; 
+    justify-content: flex-end; 
+    align-items: center; 
+    gap: 20px; 
+    border-bottom: 3px solid #800000; 
+    padding-bottom: 15px; 
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #2e4d36; 
+}
+
+.btn-logout { 
+    background-color: #6c757d; 
+    color: white !important; 
+    padding: 6px 14px; 
+    text-decoration: none; 
+    border-radius: 6px; 
+    font-size: 0.85rem; 
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+    background-color: #800000; 
+    transform: scale(1.05);
+}
+
+/* Grid de tarjetas */
+.grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 25px; 
+}
+
+/* ESTILO DE LAS TARJETAS (Alineación corregida) */
+.card { 
+    background: #ffffff; 
+    padding: 25px; 
+    border-radius: 12px; 
+    border: 1px solid #eee;
+    text-align: center; 
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    
+    /* Magia para alinear botones */
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 { 
+    color: #2e4d36; 
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.4;
+}
+
+/* BOTONES SIEMPRE AL FINAL */
+.card button {
+    background-color: #2e4d36; 
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    
+    /* Esto empuja el botón al fondo de la tarjeta */
+    margin-top: auto; 
+}
+
+.card button:hover {
+    background-color: #3d6348; 
+    box-shadow: 0 0 15px rgba(46, 77, 54, 0.5); 
+    transform: scale(1.02); 
+}
+
+.card button:active {
+    transform: scale(0.98);
+}

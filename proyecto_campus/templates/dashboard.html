@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Alumno - Técnica 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+    <div class="dashboard-container">
+        <div class="header">
+            <h1>Panel de Alumno</h1>
+            <a href="/" class="btn-logout">Cerrar Sesión</a>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Notas</h3>
+                <p>Consultá tus calificaciones del cuatrimestre de forma detallada.</p>
+                <button>Ver Notas</button>
+            </div>
+            <div class="card">
+                <h3>Asistencias</h3>
+                <p>Total: 95% de asistencia.</p>
+                <button>Ver Detalle</button>
+            </div>
+            <div class="card">
+                <h3>Horarios</h3>
+                <p>Próxima clase: Sistemas Digitales con el Profe Figueroa</p>
+                <button>Ver Calendario</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

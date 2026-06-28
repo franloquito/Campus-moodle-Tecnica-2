@@ -1,0 +1,103 @@
+/* Reset general para limpieza visual */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Tarjeta principal del Login */
+.login-card {
+    background-color: #ffffff; 
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-top: 10px solid #800000; /* Bordó Institucional */
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #2e4d36; /* Verde oscuro */
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+h2 {
+    color: #666;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+/* Grupos de entrada (DNI y Clave) */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    color: #333;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2e4d36; /* Verde al enfocar */
+}
+
+/* BOTÓN CON EFECTO DE BRILLO Y FEEDBACK */
+.btn-login {
+    background-color: #2e4d36; 
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer; /* Cambia a manito */
+    transition: all 0.3s ease; /* Suaviza todos los cambios */
+    margin-top: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.btn-login:hover {
+    background-color: #3d6348; /* Verde un poco más vivo al pasar el mouse */
+    box-shadow: 0 0 15px rgba(46, 77, 54, 0.4); /* Resplandor (brillo) verde */
+    transform: translateY(-2px); /* Pequeño salto hacia arriba */
+}
+
+.btn-login:active {
+    transform: scale(0.95); /* Efecto de "hundirse" al hacer click */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Pie de página */
+.footer-text {
+    margin-top: 25px;
+    font-size: 0.8rem;
+    color: #888;
+}

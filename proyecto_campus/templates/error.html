@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error de Acceso - Técnica 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+    <style>
+        /* Un retoque rápido para que el borde superior sea más "alerta" */
+        .login-card { border-top-color: #800000; }
+        .error-icon { font-size: 3rem; color: #800000; margin-bottom: 15px; }
+        .error-msg { color: #333; margin-bottom: 25px; line-height: 1.5; }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <div class="error-icon">⚠️</div>
+        <h1>Acceso Denegado</h1>
+        <div class="error-msg">
+            <p>El DNI o la contraseña no son correctos.</p>
+            <p>Por favor, verificá tus datos e intentalo de nuevo.</p>
+        </div>
+
+        <!-- Botón para volver con el estilo verde que ya creamos -->
+        <a href="/" style="text-decoration: none;">
+            <button class="btn-login">Volver a Intentar</button>
+        </a>
+
+        <p class="footer-text">Si olvidaste tu clave, contactá a Preceptoría.</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Virtual - Técnica 2</title>
+    <!-- Vinculamos el nuevo archivo CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+<body>
+
+    <div class="login-card">
+        <h1>E.E.S.T. N° 2</h1>
+        <h2>Campus Virtual de Gestión Escolar</h2>
+
+        <form action="/" method="POST">
+            <div class="input-group">
+                <label for="dni">Usuario (DNI):</label>
+                <input type="text" id="dni" name="dni" placeholder="Ingresá tu DNI" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password" placeholder="••••••••" required>
+            </div>
+
+            <button type="submit" class="btn-login">Ingresar</button>
+        </form>
+
+        <p class="footer-text">© 2026 - Proyecto de Modernización Escolar</p>
+    </div>
+
+</body>
+</html>
